@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Physics App</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family: Arial;
+            background:#0f172a;
+            color:white;
+        }
+
+        .header{
+            text-align:center;
+            padding:25px;
+            background: linear-gradient(90deg, #1e3a8a, #2563eb);
+        }
+
+        .header h1{
+            margin:0;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap:15px;
+            padding:20px;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:25px;
+            text-align:center;
+            border-radius:15px;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            background:#334155;
+            transform:scale(1.05);
+        }
+
+        a{
+            color:white;
+            text-decoration:none;
+        }
+
+        .footer{
+            text-align:center;
+            padding:15px;
+            color:gray;
+            font-size:12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>⚡ Physics Learning App</h1>
+        <p>Learn Anywhere, Anytime</p>
+    </div>
+
+    <div class="grid">
+
+        <a href="force.html"><div class="card">🧲 Force</div></a>
+        <a href="energy.html"><div class="card">⚡ Energy</div></a>
+        <a href="electricity.html"><div class="card">🔌 Electricity</div></a>
+        <a href="waves.html"><div class="card">🌊 Waves</div></a>
+
+        <a href="calculator.html"><div class="card">🧮 Calculator</div></a>
+        <a href="quiz.html"><div class="card">🧠 Quiz</div></a>
+
+    </div>
+
+    <div class="footer">
+        Made by Physics Student 🚀
+    </div>
+
+</body>
+</html>

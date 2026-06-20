@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Physics Calculator</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            text-align:center;
+            background:#eef3ff;
+        }
+
+        .box{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:15px;
+        }
+
+        input{
+            padding:10px;
+            margin:5px;
+            width:150px;
+        }
+
+        button{
+            padding:10px;
+            border:none;
+            background:darkblue;
+            color:white;
+            border-radius:10px;
+            cursor:pointer;
+        }
+
+        h2{
+            color:darkblue;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>🧮 Force Calculator</h1>
+
+        <input id="mass" type="number" placeholder="Mass (m)">
+        <input id="acc" type="number" placeholder="Acceleration (a)">
+
+        <br><br>
+
+        <button onclick="calculate()">Calculate</button>
+
+        <h2 id="result"></h2>
+    </div>
+
+    <script>
+        function calculate(){
+            let m = document.getElementById("mass").value;
+            let a = document.getElementById("acc").value;
+
+            let F = m * a;
+
+            document.getElementById("result").innerText =
+                "Force = " + F + " N";
+        }
+    </script>
+
+</body>
+</html>

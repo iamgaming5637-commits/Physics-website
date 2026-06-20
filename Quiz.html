@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Physics Quiz</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#eef3ff;
+            text-align:center;
+        }
+
+        .box{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:15px;
+        }
+
+        button{
+            padding:10px;
+            margin:5px;
+            border:none;
+            border-radius:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🧠 Physics Quiz</h1>
+
+<h2 id="score">Score: 0/2</h2>
+
+<div class="box">
+    <p>Q1: Force formula?</p>
+    <button onclick="answer(true,this)">F = m × a</button>
+    <button onclick="answer(false,this)">F = m / a</button>
+</div>
+
+<div class="box">
+    <p>Q2: Unit of current?</p>
+    <button onclick="answer(false,this)">Volt</button>
+    <button onclick="answer(true,this)">Ampere</button>
+</div>
+
+<script>
+let score = 0;
+let total = 2;
+
+function answer(isCorrect, btn){
+
+    if(btn.parentElement.classList.contains("done")) return;
+
+    btn.parentElement.classList.add("done");
+
+    if(isCorrect){
+        score++;
+        btn.style.background = "lightgreen";
+    } else {
+        btn.style.background = "lightcoral";
+    }
+
+    document.getElementById("score").innerText =
+        "Score: " + score + "/" + total;
+}
+</script>
+
+</body>
+</html>
